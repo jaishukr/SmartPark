@@ -1,0 +1,433 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.dashboard {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.topbar {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 20px 24px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.live-pill {
+  background-color: #15803d;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.kpi-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.kpi-card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px 14px;
+  min-width: 115px;
+}
+
+.kpi-label {
+  display: block;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.kpi-value {
+  font-size: 18px;
+}
+
+.green-text { color: #4ade80; }
+.red-text { color: #f87171; }
+.blue-text { color: #60a5fa; }
+
+.panel {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.panel h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.muted-text {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.preset-group,
+.lot-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  align-items: center;
+}
+
+.text-input,
+.select-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.primary-btn,
+.vip-cta-btn,
+.secondary-btn,
+.checkout-btn,
+.mini-exit-btn {
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+.vip-cta-btn {
+  background-color: #d97706;
+  color: #ffffff;
+  padding: 11px 16px;
+  font-size: 13px;
+}
+
+.secondary-btn {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.checkout-btn {
+  background-color: #0f766e;
+  color: #ffffff;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.mini-exit-btn {
+  background-color: #b91c1c;
+  color: #ffffff;
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.pass-banner {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background-color: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #1e40af;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.error-text {
+  color: #b91c1c;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.success-text {
+  color: #15803d;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.parking-lot {
+  background-color: #1e293b;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.driving-lane {
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-top: 2px dashed #64748b;
+  border-bottom: 2px dashed #64748b;
+  color: #cbd5e1;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.slot-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 115px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top: 5px solid #22c55e;
+}
+
+.slot-card.occupied {
+  border-top-color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.slot-header,
+.slot-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.slot-id {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.type-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background-color: #e2e8f0;
+}
+
+.slot-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.plate-tag {
+  font-size: 13px;
+  color: #991b1b;
+}
+
+.vehicle-meta,
+.timer-tag {
+  font-size: 12px;
+  color: #475569;
+}
+
+.open-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #15803d;
+}
+
+.load-more-row {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.empty-row {
+  text-align: center;
+  color: #64748b;
+  padding: 18px;
+}
+
+.tier-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.tier-badge.vip_pass {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.tier-badge.monthly_pass {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.pass-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.pass-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px;
+  background-color: #f8fafc;
+}
+
+.pass-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.pass-plate {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.pass-validity {
+  font-size: 12px;
+  color: #15803d;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.two-col-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.receipt-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.total-row {
+  border-top: 1px solid #cbd5e1;
+  padding-top: 10px;
+  font-size: 16px;
+}
